@@ -165,3 +165,11 @@
 [submodule "plugins/nvim-scissors"]
 	path = plugins/nvim-scissors
 	url = https://github.com/chrisgrieser/nvim-scissors
+[submodule "grammars/tree-sitter-java"]
+	path = grammars/tree-sitter-java
+	url = https://github.com/tree-sitter/tree-sitter-java
+	shallow = true
+[submodule "grammars/tree-sitter-javadoc"]
+	path = grammars/tree-sitter-javadoc
+	url = https://github.com/rmuir/tree-sitter-javadoc
+	shallow = true
