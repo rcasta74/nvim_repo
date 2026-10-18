@@ -153,18 +153,23 @@
 [submodule "plugins/codecompanion.nvim"]
 	path = plugins/codecompanion.nvim
 	url = https://github.com/olimorris/codecompanion.nvim
+	shallow = true
 [submodule "plugins/cc-adapter-gemini-code-assist.nvim"]
 	path = plugins/cc-adapter-gemini-code-assist.nvim
 	url = https://github.com/viespejo/cc-adapter-gemini-code-assist.nvim
+	shallow = true
 [submodule "plugins/cc-adapter-vertex-ai.nvim"]
 	path = plugins/cc-adapter-vertex-ai.nvim
 	url = https://github.com/viespejo/cc-adapter-vertex-ai.nvim
+	shallow = true
 [submodule "plugins/gemini.nvim"]
 	path = plugins/gemini.nvim
 	url = https://github.com/kiddos/gemini.nvim
+	shallow = true
 [submodule "plugins/nvim-scissors"]
 	path = plugins/nvim-scissors
 	url = https://github.com/chrisgrieser/nvim-scissors
+	shallow = true
 [submodule "grammars/tree-sitter-java"]
 	path = grammars/tree-sitter-java
 	url = https://github.com/tree-sitter/tree-sitter-java
@@ -172,4 +177,28 @@
 [submodule "grammars/tree-sitter-javadoc"]
 	path = grammars/tree-sitter-javadoc
 	url = https://github.com/rmuir/tree-sitter-javadoc
+	shallow = true
+[submodule "plugins/nvim-dap-view"]
+	path = plugins/nvim-dap-view
+	url = https://github.com/igorlfs/nvim-dap-view
+	shallow = true
+[submodule "plugins/nvim-nio"]
+	path = plugins/nvim-nio
+	url = https://github.com/nvim-neotest/nvim-nio
+	shallow = true
+[submodule "plugins/nvim-web-devicons"]
+	path = plugins/nvim-web-devicons
+	url = https://github.com/nvim-tree/nvim-web-devicons
+	shallow = true
+[submodule "plugins/neogit"]
+	path = plugins/neogit
+	url = https://github.com/NeogitOrg/neogit
+	shallow = true
+[submodule "plugins/diffview.nvim"]
+	path = plugins/diffview.nvim
+	url = https://github.com/sindrets/diffview.nvim
+	shallow = true
+[submodule "plugins/codediff.nvim"]
+	path = plugins/codediff.nvim
+	url = https://github.com/esmuellert/codediff.nvim
 	shallow = true
